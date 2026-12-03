@@ -1,5 +1,7 @@
 # Shotik audit: free onboarding and paywall review for iOS apps, in Claude Code
 
+[![Security: A — Skills Directory](https://www.skillsdirectory.com/api/skills/rahimwws-audit/badge)](https://www.skillsdirectory.com/skills/rahimwws-audit)
+
 Find what loses money in your app's onboarding and paywall. Run one prompt in Claude Code inside your app's repo: it rebuilds every onboarding and paywall screen from your code and lists the likely problems, each with why, a fix and the file and line behind it. Free, no signup.
 
 Works with Swift (SwiftUI and UIKit), Expo, React Native and Flutter apps. Made by [Shotik](https://shotik.app).
@@ -28,7 +30,7 @@ claude plugin marketplace add rahimwws/shotik-audit
 claude plugin install shotik@shotik
 ```
 
-Then run `/shotik:audit` in any app repo, or just ask Claude to audit your onboarding and paywall.
+Then run `/shotik:shotik-onboarding-paywall-audit` in any app repo, or just ask Claude to audit your onboarding and paywall.
 
 The skill is a thin wrapper: it fetches [shotik.app/audit.md](https://shotik.app/audit.md) on every run, so the instructions are always the current ones and this repo never needs an update for them.
 
