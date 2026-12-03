@@ -1,0 +1,17 @@
+{
+  "name": "shotik",
+  "owner": {
+    "name": "Shotik",
+    "url": "https://shotik.app"
+  },
+  "metadata": {
+    "description": "Shotik's free onboarding and paywall audit for iOS apps, as a Claude Code plugin."
+  },
+  "plugins": [
+    {
+      "name": "shotik",
+      "source": "./",
+      "description": "Free audit of an iOS app's onboarding and paywall code: every screen rebuilt, each problem with why, a fix and the file and line."
+    }
+  ]
+}

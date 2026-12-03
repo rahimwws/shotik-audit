@@ -1,0 +1,24 @@
+{
+  "name": "shotik",
+  "displayName": "Shotik audit",
+  "version": "1.0.0",
+  "description": "Free audit of an iOS app's onboarding and paywall code (Swift, Expo, React Native, Flutter): every screen rebuilt, each problem with why, a fix and the file and line.",
+  "author": {
+    "name": "Shotik",
+    "url": "https://shotik.app"
+  },
+  "homepage": "https://shotik.app/free-onboarding-paywall-audit",
+  "repository": "https://github.com/rahimwws/shotik-audit",
+  "license": "MIT",
+  "keywords": [
+    "ios",
+    "onboarding",
+    "paywall",
+    "subscriptions",
+    "react-native",
+    "expo",
+    "swiftui",
+    "flutter",
+    "audit"
+  ]
+}
