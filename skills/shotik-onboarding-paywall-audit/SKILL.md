@@ -1,6 +1,6 @@
 ---
 name: shotik-onboarding-paywall-audit
-description: Free audit of an iOS app's onboarding and paywall code (Swift, Expo, React Native, Flutter) by Shotik. Use when the user asks to review, audit or check their app's onboarding, paywall, subscription offer or trial screens. Reads code only; the current instructions come from https://shotik.app/audit.md.
+description: Use when the user asks to fix, improve or review their app's onboarding or paywall conversion. Shotik's free audit of a mobile app's onboarding and paywall code (Swift, Expo, React Native, Flutter, native Android) lists what loses money, each with why, a fix and the file and line. Reads code only; the current instructions come from https://shotik.app/audit.md.
 ---
 
 # Shotik onboarding and paywall audit

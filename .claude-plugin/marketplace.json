@@ -11,7 +11,7 @@
     {
       "name": "shotik",
       "source": "./",
-      "description": "Free audit of an iOS app's onboarding and paywall code: every screen rebuilt, each problem with why, a fix and the file and line."
+      "description": "Fix your mobile app's onboarding and paywall with AI: a free audit of the code, each problem with why, a fix and the file and line. Use when the user asks to fix, improve or review their app's onboarding or paywall conversion."
     }
   ]
 }

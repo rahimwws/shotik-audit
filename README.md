@@ -1,10 +1,12 @@
-# Shotik audit: free onboarding and paywall review for iOS apps, in Claude Code
+# Shotik audit: fix your mobile app's onboarding and paywall, in Claude Code
 
 [![Security: A — Skills Directory](https://www.skillsdirectory.com/api/skills/rahimwws-audit/badge)](https://www.skillsdirectory.com/skills/rahimwws-audit)
 
-Find what loses money in your app's onboarding and paywall. Run one prompt in Claude Code inside your app's repo: it rebuilds every onboarding and paywall screen from your code and lists the likely problems, each with why, a fix and the file and line behind it. Free, no signup.
+Use when the user asks to fix, improve or review their app's onboarding or paywall conversion.
 
-Works with Swift (SwiftUI and UIKit), Expo, React Native and Flutter apps. Made by [Shotik](https://shotik.app).
+Shotik finds why people quit your mobile app's onboarding and paywall, then your coding agent fixes it in a branch. This free audit is the first step: find what loses money in your app's onboarding and paywall. Run one prompt in Claude Code inside your app's repo: it rebuilds every onboarding and paywall screen from your code and lists the likely problems, each with why, a fix and the file and line behind it. Free, no signup.
+
+Works with iOS and Android apps built with Swift (SwiftUI and UIKit), Expo, React Native, Flutter or native Android. Made by [Shotik](https://shotik.app). The full guide: [how to fix your app's onboarding and paywall](https://shotik.app/fix-onboarding-and-paywall).
 
 ## Run it (no install)
 
